@@ -14,7 +14,7 @@ Python, SQL, PySpark
 Scikit-learn, Random Forest, Anomaly Detection, Model Evaluation  
 
 **AI & NLP:**  
-OpenAI GPT, AI Agents, Intent Routing, Tool-Based Architectures  
+Claude API, OpenAI GPT, RAG, AI Agents, Intent Routing, Tool-Based Architectures  
 
 **Data Analysis & Visualization:**  
 Pandas, NumPy, Matplotlib, Seaborn, Plotly  
@@ -28,6 +28,7 @@ Streamlit (interactive dashboards & AI interfaces)
 
 | Project | Description |
 |----------|-------------|
+| [**Agentic RAG Assistant**](projects/agentic_rag_assistant) | Document Q&A agent on the Claude API. Breaks questions into sub-questions, retrieves context for each, and retries when context is thin. Served with FastAPI. |
 | **Hybrid AI Agent** | AI agent that detects user intent and routes analytics questions (churn, revenue, customer counts) to specialized tools. Includes Streamlit interface. |
 | **Paris Travel Assistant** | GPT-powered conversational assistant delivering travel insights about Paris landmarks and museums. |
 | **Fraud Detection Model** | Random Forest model for fraud detection in highly imbalanced datasets with precision/recall optimization. |
