@@ -14,13 +14,10 @@ Python, SQL, PySpark
 Scikit-learn, Random Forest, Anomaly Detection, Model Evaluation  
 
 **AI & NLP:**  
-Claude API, OpenAI GPT, RAG, AI Agents, Intent Routing, Tool-Based Architectures  
+Claude API, OpenAI GPT, RAG, AI Agents, FASTAPI, FAISS, LLM Evaluation, Tool-Based Architectures  
 
 **Data Analysis & Visualization:**  
 Pandas, NumPy, Matplotlib, Seaborn, Plotly  
-
-**Application Development:**  
-Streamlit (interactive dashboards & AI interfaces)
 
 ---
 
@@ -45,5 +42,5 @@ Streamlit (interactive dashboards & AI interfaces)
 
 ## 🔹 Connect With Me
 
-LinkedIn: zarahkhan101 
+LinkedIn: [LinkedIn](https://www.linkedin.com/in/zarahkhan101) 
 Email: zarahkhan1101@gmail.com
