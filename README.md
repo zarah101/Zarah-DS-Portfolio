@@ -1,5 +1,5 @@
 # Hi, I'm Zarah 👋  
-Data Scientist | Machine Learning & NLP | AI & Generative AI Enthusiast  
+AI Engineer | LLM Agents, RAG & Evaluation
 
 Welcome to my GitHub portfolio. Here you'll find a curated collection of projects demonstrating my work in machine learning, AI agents, data analysis, and visualization.
 
