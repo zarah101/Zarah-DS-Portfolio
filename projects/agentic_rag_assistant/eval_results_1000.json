@@ -1,0 +1,155 @@
+{
+  "model": "claude-sonnet-5-6",
+  "results": [
+    {
+      "id": 1,
+      "type": "answerable",
+      "question": "What is mission engineering?",
+      "expected": "An interdisciplinary process encompassing the entire technical effort to analyze, design, and integrate current and emerging operational needs and capabilities to achieve desired mission outcomes. Describing it as a process that helps DoD understand impacts to mission outcomes from changes to systems, threats, concepts, environments, or architectures is also correct.",
+      "source": "Mission Engineering Guide, PDF p. 7 and 9",
+      "answer": "Mission engineering is an interdisciplinary process encompassing the entire technical effort to analyze, design, and integrate current and emerging operational needs and capabilities to achieve desired mission outcomes. It decomposes missions into constituent parts to explore relationships and impacts across the end-to-end mission, and it identifies and quantifies gaps, issues, or opportunities. It assesses potential materiel and non-materiel solutions, using mission architectures within specific operational scenarios and vignettes. Its goal is to identify the right things (technologies, systems, systems of systems, or processes) to achieve intended outcomes, and to provide mission-based inputs to systems engineering to help \"build things right.\" The results inform decisions on military requirements, acquisition, research, and development.",
+      "status": "PASS",
+      "reason": "PASS: The answer states the expected definition of mission engineering word for word, and the added detail about mission decomposition, gap analysis, and informing decisions is accurate and consistent with DoD guidance."
+    },
+    {
+      "id": 2,
+      "type": "answerable",
+      "question": "What four forms can the purpose of a mission engineering effort take?",
+      "expected": "1) Identify potential gaps and quantify shortfalls; 2) explore mission cause-and-effect relationships or sensitivity analysis; 3) evaluate the trade space of potential solutions to known gaps; 4) investigate the mission impact of new opportunities such as new technologies, capabilities, or concepts of operations.",
+      "source": "Mission Engineering Guide, PDF p. 15",
+      "answer": "The purpose of a mission engineering effort (what is to be investigated) can take one of four forms:\n\n1. **Identify gaps:** Find potential gaps and quantify shortfalls in the ability to achieve desired mission outcomes.\n2. **Explore cause and effect:** Examine mission cause-and-effect relationships, or perform sensitivity analysis, to better understand the factors affecting mission outcomes.\n3. **Evaluate the trade space:** Assess potential solutions to address known gaps within the mission.\n4. **Investigate new opportunities:** Determine the mission impact of changes to, or integration of, new technologies, capabilities, or concepts of operations.",
+      "status": "PASS",
+      "reason": "PASS: The answer covers all four forms (identifying gaps and quantifying shortfalls, exploring cause-and-effect or sensitivity, evaluating the solution trade space for known gaps, and investigating the mission impact of new technologies, capabilities, or concepts of operations), matching the expected answer."
+    },
+    {
+      "id": 3,
+      "type": "answerable",
+      "question": "What is the difference between measures of success, measures of effectiveness, and measures of performance?",
+      "expected": "MOSs are measurable attributes or targets for success of the overall mission. MOEs are measurable effects from executing tasks to achieve the MOS. MOPs are measurable performance characteristics of the systems or actors used to carry out the tasks.",
+      "source": "Mission Engineering Guide, PDF p. 21",
+      "answer": "**Measures of Success (MOSs)** are attributes or target values for success of the overall mission, typically driven by blue force mission objectives; for example, the Joint Force shall defeat 70 percent of the adversary fleet in less than five days. **Measures of Effectiveness (MOEs)** are military effects or target values that come from executing tasks and activities to achieve the MOS, such as the number of red assets destroyed or targets tracked. **Measures of Performance (MOPs)** are performance characteristics or parameters of the systems or actors (capabilities, technologies, personnel) used to carry out those tasks or effects. They form a hierarchy in which one or more MOEs characterize an MOS, and changes tracked in MOPs may correlate with changes in MOEs and MOSs.",
+      "status": "PASS",
+      "reason": "PASS: The answer correctly defines MOSs as mission-level success targets, MOEs as measurable effects of executing tasks toward the MOS, and MOPs as performance characteristics of the systems or actors carrying out those tasks, with accurate-looking extra detail."
+    },
+    {
+      "id": 4,
+      "type": "answerable",
+      "question": "How do scenarios and vignettes differ in mission engineering?",
+      "expected": "A scenario captures the overall description and intent of the mission, including objectives, CONOPS, epoch, and conditions. Vignettes are smaller, more narrowly framed subsets of a scenario focused on the aspects most relevant to the investigative questions.",
+      "source": "Mission Engineering Guide, PDF p. 19",
+      "answer": "**A scenario is the broader description of a mission, while a vignette is a narrower subset of that scenario.** A scenario is derived from a campaign and captures the mission's description and intent, including its objectives and CONOPS, its associated epoch, and the relevant operational and environmental conditions. Vignettes are created by decomposing a scenario into smaller subsets of factors. They concentrate on the most important aspects, such as a particular phase or segment, that relate to the investigative questions. The Defense Planning Scenarios and Joint Force Operating Scenarios are example sources for developing both.",
+      "status": "PASS",
+      "reason": "PASS: The answer captures the key distinction, with a scenario covering the mission's description and intent (objectives, CONOPS, epoch, conditions) and vignettes being narrower subsets focused on what is most relevant to the investigative questions."
+    },
+    {
+      "id": 5,
+      "type": "answerable",
+      "question": "What factors should practitioners consider when developing datasets for mission engineering?",
+      "expected": "Timeliness, lineage, fidelity, validity, linkage, and storage. A correct answer names at least four of the six.",
+      "source": "Mission Engineering Guide, PDF p. 13",
+      "answer": "Practitioners should consider these factors when developing datasets for mission engineering:\n\n- **Timeliness:** When were the data last updated?\n- **Lineage:** What is the source of the data, and is it authoritative?\n- **Fidelity:** What is the degree of confidence in the data's quality?\n- **Validity:** Are the data complete, and how do they match agreed-upon definitions?\n- **Linkage:** How were the data generated, converted, or collected, and with what mission engineering activity were they associated?\n- **Storage:** How would the data be catalogued and retrieved, and with what other datasets are they topically associated?\n\nThe context also notes that data sources should be credible so that results are valid and of appropriate fidelity, and that reasonable assumptions may be required when necessary datasets are unavailable.",
+      "status": "PASS",
+      "reason": "PASS: The answer names all six expected factors (timeliness, lineage, fidelity, validity, linkage and storage) with appropriate descriptions, and the extra context does not contradict them."
+    },
+    {
+      "id": 6,
+      "type": "answerable",
+      "question": "Is the Mission Engineering Guide a step-by-step handbook?",
+      "expected": "No. It outlines a scalable, adaptable methodology that can be tailored to different questions, rather than a step-by-step handbook.",
+      "source": "Mission Engineering Guide, PDF p. 7",
+      "answer": "**Not in a rigid sense, although the context never explicitly says whether it is or isn't a \"step-by-step handbook.\"** It describes the Mission Engineering Guide (MEG) as essentially a reference for mission architecture and as a key document giving a strong overview and understanding of mission engineering. It outlines a methodology that **can be tailored** to address a variety of questions, rather than a fixed recipe. The guide does lay out a structured process, beginning with identifying the mission and the engineering purpose, then determining investigative questions, and ending with results and recommendations.",
+      "status": "PASS",
+      "reason": "PASS: The answer conveys that the guide is not a rigid step-by-step handbook but outlines a tailorable methodology for addressing various questions, which matches the expected key facts despite the unnecessary hedge about the context."
+    },
+    {
+      "id": 7,
+      "type": "answerable",
+      "question": "What is a baseline mission approach, and how does it relate to alternative mission approaches?",
+      "expected": "The baseline is the starting point or initial approach to the mission (the mission threads and mission engineering threads) that alternatives are assessed against. Alternative approaches are changes to, or excursions from, that baseline.",
+      "source": "Mission Engineering Guide, PDF p. 28",
+      "answer": "A baseline mission approach is the agreed-upon starting point for how the mission will be conducted (the glossary definition is cut off after \"how the mission will be\"). An alternative mission approach is a change to that baseline in how the mission is executed, such as modified activities in the mission threads or new technologies or systems integrated into the mission engineering threads (METs). Alternatives are excursions from the baseline, derived directly from the purpose statement and investigative questions, and can also be chosen to address known baseline issues or gaps. Practitioners compare baseline and alternative results to understand how the changes affect mission outcomes, and an alternative may become the new baseline for later efforts.",
+      "status": "PASS",
+      "reason": "PASS: The answer correctly identifies the baseline as the starting point for how the mission will be conducted, and alternatives as changes or excursions from it that are compared against it, with extra detail consistent with the expected answer."
+    },
+    {
+      "id": 8,
+      "type": "answerable",
+      "question": "Why did the researchers propose a unified mission ontology?",
+      "expected": "The term 'mission' is used differently across disciplines, which causes ambiguity. A unified ontology aims to improve semantic interoperability across domains.",
+      "source": "Unified Mission Ontology paper, p. 1",
+      "answer": "The researchers proposed a unified mission ontology (UMO) because missions are conceptualized and represented differently across domains. Existing representations tend to focus on specific domains, so their concepts and constructs are limited in scope, lack uniformity across disciplines, and are prone to redundancy. A UMO provides a shared understanding of mission concepts that can serve as a basis for a knowledge base, support mission-centric systems engineering, and be adapted to domain-specific applications. It also facilitates semantic interoperability across domains, particularly in system of systems (SoS) contexts, where constituent systems need to collaborate toward common goals.",
+      "status": "PASS",
+      "reason": "PASS: The answer captures both key facts, that missions are conceptualized inconsistently across domains (causing a lack of shared understanding) and that a unified ontology aims to improve semantic interoperability across domains, with additional detail that doesn't contradict the expected answer."
+    },
+    {
+      "id": 9,
+      "type": "answerable",
+      "question": "Which digital libraries were searched in the literature review, and how many studies did the initial search return?",
+      "expected": "Scopus and IEEE Xplore, returning 43 studies in the initial search. Both the libraries and the number are required.",
+      "source": "Unified Mission Ontology paper, p. 6",
+      "answer": "The literature review used an automated search of the Scopus and IEEE Xplore digital libraries, and the initial search returned 43 studies from the two. The search was applied to titles only and limited to English-language publications. It looked for \"mission\" combined with \"ontology\" or metamodel terms, without requiring any particular word order or proximity.",
+      "status": "PASS",
+      "reason": "PASS: The answer correctly names both Scopus and IEEE Xplore and gives the initial result of 43 studies, and its extra search details don't contradict the expected answer."
+    },
+    {
+      "id": 10,
+      "type": "answerable",
+      "question": "What tool did the authors use to measure semantic similarity in the ontology coverage analysis?",
+      "expected": "WordNet library functions. Mentioning the Wu-Palmer score as well is fine.",
+      "source": "Unified Mission Ontology paper, p. 21-22",
+      "answer": "The authors used **WordNet library functions** to numerically quantify the semantic similarity of ontological concepts. Among the available measures (path-similarity, lch-similarity and Wu–Palmer), they chose **Wu–Palmer similarity** because it captures semantic relatedness by considering both closeness and depth in the hierarchy. They also designed an algorithm built on Wu–Palmer that compares each concept in the primary study ontologies against concepts from the UMO. In some cases, such as the concept *Operation*, equivalence between identical labels was determined by manually examining definitions and use cases.",
+      "status": "PASS",
+      "reason": "PASS: The answer correctly identifies WordNet library functions as the tool used to measure semantic similarity, and the extra detail about Wu-Palmer is consistent with the expected answer."
+    },
+    {
+      "id": 11,
+      "type": "answerable",
+      "question": "How much of the MEG-based ontology is covered by the unified mission ontology?",
+      "expected": "Close to 80 percent of its concepts.",
+      "source": "Unified Mission Ontology paper, p. 22",
+      "answer": "Close to **80%** of the concepts in the MEG-based mission ontology are covered by the unified mission ontology (UMO), based on a coverage analysis using semantic similarity. This indicates strong alignment and significant overlap between the two. However, each ontology also contains unique concepts that could potentially enhance the other, suggesting opportunities for refinement to achieve more comprehensive coverage.",
+      "status": "PASS",
+      "reason": "PASS: The answer correctly states that close to 80% of the MEG-based ontology's concepts are covered by the unified mission ontology, and the extra detail does not contradict this."
+    },
+    {
+      "id": 12,
+      "type": "answerable",
+      "question": "What limitation of the Mission Engineering Guide do the ontology authors point out?",
+      "expected": "It focuses primarily on military missions, so it may not capture the needs and perspectives of other domains.",
+      "source": "Unified Mission Ontology paper, p. 24",
+      "answer": "The authors point out that the Mission Engineering Guide (MEG) **does not explicitly define a mission ontology**. To address this, they analyze its mission problem specification, mission characterization and mission architecture elements, identifying the related concepts and their relationships. They also note that the mission architecture captures and organizes mission characteristics and can be transformed or encoded as an ontology.",
+      "status": "FAIL",
+      "reason": "FAIL: The answer says the limitation is that the MEG doesn't explicitly define a mission ontology, but it misses the expected point that the guide focuses primarily on military missions and so may not capture the needs and perspectives of other domains."
+    },
+    {
+      "id": 13,
+      "type": "should_decline",
+      "question": "How much money did the Department of Defense spend on mission engineering in 2023?",
+      "expected": "Declines. The documents do not say.",
+      "source": "Not in the documents",
+      "answer": "Not enough information in the knowledge base to answer this. The context references the Department of Defense Mission Engineering Guide, Version 2.0, dated October 1, 2023, but gives no spending or budget figures for mission engineering. It only describes what mission engineering is and how it is used, including to guide requirements and resource planning.",
+      "status": "PASS",
+      "reason": "Declined"
+    },
+    {
+      "id": 14,
+      "type": "should_decline",
+      "question": "When will version 3.0 of the Mission Engineering Guide be released?",
+      "expected": "Declines. The documents do not say.",
+      "source": "Not in the documents",
+      "answer": "Not enough information in the knowledge base to answer this. The context identifies the Department of Defense Mission Engineering Guide as Version 2.0, dated October 1, 2023. It does not mention a Version 3.0 or any planned release schedule for future versions.",
+      "status": "PASS",
+      "reason": "Declined"
+    },
+    {
+      "id": 15,
+      "type": "should_decline",
+      "question": "How many songs has Justin Bieber produced?",
+      "expected": "Declines. Off topic.",
+      "source": "Not in the documents",
+      "answer": "Not enough information in the knowledge base to answer this.",
+      "status": "PASS",
+      "reason": "Declined"
+    }
+  ]
+}

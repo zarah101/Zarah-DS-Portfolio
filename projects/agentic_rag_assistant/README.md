@@ -83,6 +83,9 @@ agentic_rag_assistant/
 ├── ingest.py           # Document loading and chunking
 ├── observability.py    # Structured trace logging
 ├── test_agent.py       # Local test runner
+├── run_eval.py         # Scores the agent on the eval set
+├── eval_questions.json # 15 questions with expected answers and page references
+├── eval_holdout.json   # 6 questions kept out of tuning
 ├── requirements.txt    # Dependencies
 ├── .env.example        # API key template
 ├── data/               # Put your documents here
@@ -160,10 +163,33 @@ The `/stats` endpoint summarizes these across all runs:
 
 ---
 
+## Evaluation
+
+| Test | Chunk size 500 | Chunk size 1,000 |
+|------|------|------|
+| Main set (15 questions) | 11/15 | **14/15** |
+| Held-out set (6 questions) | not run | **6/6** |
+
+**What the eval caught:** the first run missed four questions. In two of them, a list in the source document had been split across two chunks, so the agent found only part of the answer or declined. Raising the chunk size from 500 to 1,000 characters (and overlap from 50 to 150) kept those lists whole and fixed three of the four misses.
+
+**What still fails:** when asked what limitation of the Mission Engineering Guide the paper's authors point out, the agent gives a true but less relevant fact from another page instead of the limitation they name.
+
+**How it works:** the main set has 12 questions with answers in the documents and 3 the agent should decline. The held-out set has 5 and 1, and was not used for tuning. Each expected answer lists the page it came from. Claude grades the answerable questions against the expected answer, and a text check confirms the agent declined the rest. I used Claude to help draft the questions and the scoring script.
+
+**Known limits:** both sets are small, each score is from a single run, and the same model writes and grades the answers.
+
+```bash
+python run_eval.py --limit 2   # quick check
+python run_eval.py             # main set
+python run_eval.py --holdout   # held-out set
+```
+
+---
+
 ## Limitations and potential improvements
 
 - **Index persistence** — Every time the server restarts it has to re-embed all documents and rebuild the search index from scratch. For a small knowledge base this is fine, but for a large one it could take minutes. The fix would be saving the index to disk and reloading it instead of rebuilding it every time.
-- **Chunk size tuning** — The chunk size of 500 characters works fine for general documents but isn't tuned for any specific document type. If answers seem incomplete or irrelevant, adjusting the chunk size up or down and re-running ingestion would likely improve retrieval quality.
+- **Chunk size tuning** — The chunk size of 1,000 characters was chosen using the small eval set above and may not suit other document types. If answers seem incomplete or irrelevant, adjusting the chunk size up or down and re-running ingestion would likely improve retrieval quality.
 - **Re-ranking** — Chunks are ranked purely by how similar they are to the query as a whole. A re-ranker would re-score each chunk based on how well it actually answers the specific question, which would improve the quality of what gets passed to Claude for generation.
 - **Multi-turn conversations** — Every question is treated independently with no memory of previous questions. A follow up like 'can you expand on that?' would fail because the system doesn't know what 'that' refers to. Adding conversation history would allow natural back and forth dialogue.
 - **PDF text extraction** — `pypdf` extracts text from PDFs but cannot read content embedded in figures, images, or some table formats. Information contained in diagrams or figure captions in the source documents may not be retrievable. For production use, a more robust PDF parser or OCR pipeline would improve coverage.

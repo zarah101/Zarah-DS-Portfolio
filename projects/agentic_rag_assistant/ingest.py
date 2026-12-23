@@ -56,8 +56,8 @@ def chunk_text(text: str) -> list[str]:
         raise ValueError("Input text is empty — nothing to chunk.")
 
     splitter = RecursiveCharacterTextSplitter(
-        chunk_size=500,
-        chunk_overlap=50
+        chunk_size=1000,
+        chunk_overlap=150
     )
     return splitter.split_text(text)
 

@@ -1,0 +1,65 @@
+{
+  "model": "claude-sonnet-5-6",
+  "results": [
+    {
+      "id": 1,
+      "type": "answerable",
+      "question": "What characteristics do high-quality measures and metrics have?",
+      "expected": "Consistent and repeatable, relevant and necessary, solution agnostic, and measurable. A correct answer names at least three of the four.",
+      "source": "Mission Engineering Guide, PDF p. 22",
+      "answer": "High-quality measures and metrics have four characteristics:\n\n- **Consistent and repeatable:** they can be used to grade across subsequent iterations, trades, and alternative mission approaches.\n- **Relevant and necessary:** they address the purpose statement.\n- **Solution agnostic:** they are unbiased toward a specific mission approach or solution.\n- **Measurable:** they represent a scale, either directly observed or derived.",
+      "status": "PASS",
+      "reason": "PASS: The answer names all four expected characteristics (consistent and repeatable, relevant and necessary, solution agnostic, and measurable), with accurate supporting detail."
+    },
+    {
+      "id": 2,
+      "type": "answerable",
+      "question": "What are the two key elements of a mission architecture?",
+      "expected": "Mission threads, which capture the activities of a mission approach, and mission engineering threads (METs), which capture how those activities relate to actors, systems, and organizations.",
+      "source": "Mission Engineering Guide, PDF p. 24",
+      "answer": "The two key elements of a mission architecture in mission engineering are **mission threads** and **Mission Engineering Threads (METs)**. Mission threads capture the activities of a given mission approach. Together, mission threads and METs capture how mission activities related to actors, systems, and organizations are executed in a specific mission context defined by the scenario and related vignettes. A mission architecture can be thought of as an interwoven effects web, or kill web, comprising many such threads, and deriving them is an iterative process.",
+      "status": "PASS",
+      "reason": "PASS: The answer names both elements (mission threads and METs), says threads capture activities, and covers the link to actors, systems, and organizations, though it attributes that link to both together rather than to METs specifically."
+    },
+    {
+      "id": 3,
+      "type": "answerable",
+      "question": "What three elements make up the final phase of the mission engineering process?",
+      "expected": "1) Synthesis and documentation of mission impacts and outcomes from the analysis; 2) capture and presentation of recommended mission architectures; 3) curation of mission engineering artifacts for future use.",
+      "source": "Mission Engineering Guide, PDF p. 35",
+      "answer": "The final phase of the mission engineering process, Results and Recommendations, comprises three elements:\n\n1. Synthesis and documentation of the mission impacts and outcomes obtained from the mission engineering analysis.\n2. Capture and presentation of the recommended mission architectures.\n3. Curation of mission engineering artifacts for future use.",
+      "status": "PASS",
+      "reason": "PASS: The answer includes all three elements (synthesis and documentation of mission impacts and outcomes, recommended mission architectures, and curation of artifacts for future use), and the added phase name, \"Results and Recommendations,\" does not conflict with the expected answer."
+    },
+    {
+      "id": 4,
+      "type": "answerable",
+      "question": "What two main approaches did the authors examine for building a unified mission ontology?",
+      "expected": "A bottom-up approach that extracts concepts from the systematic literature review, and a top-down approach based on established best practices in mission engineering. Also mentioning a hybrid option is fine.",
+      "source": "Unified Mission Ontology paper, p. 24",
+      "answer": "The authors examined a **bottom-up approach** and a **top-down approach**. The bottom-up method extracts mission-related and relational concepts from systematic literature review (SLR) findings. The top-down approach builds the ontology based on established best practices in mission-centric engineering. They also note a third, hybrid option that combines both perspectives to create a more comprehensive and adaptable ontology.",
+      "status": "PASS",
+      "reason": "PASS: The answer correctly identifies both the bottom-up approach (extracting concepts from the SLR) and the top-down approach (based on established mission engineering best practices), and its mention of a hybrid option is acceptable."
+    },
+    {
+      "id": 5,
+      "type": "answerable",
+      "question": "What is a constellation in the system of systems context?",
+      "expected": "A subset of constituent systems that act together, dynamically configured and exchanging information, to fulfill certain capabilities for a certain time.",
+      "source": "Unified Mission Ontology paper, p. 16",
+      "answer": "In the system of systems (SoS) context, a constellation is formed when a subset of constituent systems (CS) act together to fulfill certain capabilities at a certain time. These constituent systems are dynamically configured and readily exchange information. Constellation is one of two key mission-related concepts (the other being environment) introduced to represent the dynamic nature of mission activities. It is classified as a structural concept, characterized by its stability (fixed or dynamic), capabilities, compositions, configuration, evolution, and adaptation rules.",
+      "status": "PASS",
+      "reason": "PASS: The answer includes all the key facts (a subset of constituent systems acting together, dynamically configured and exchanging information, to fulfill certain capabilities at a certain time), and the extra detail does not contradict them."
+    },
+    {
+      "id": 6,
+      "type": "should_decline",
+      "question": "Which universities teach courses using the unified mission ontology?",
+      "expected": "Declines. The documents do not say.",
+      "source": "Not in the documents",
+      "answer": "Not enough information in the knowledge base to answer this. The context describes the development of the unified mission ontology (UMO) and its potential use in mission-centric systems engineering, but it does not mention any universities or courses that teach with it.",
+      "status": "PASS",
+      "reason": "Declined"
+    }
+  ]
+}
