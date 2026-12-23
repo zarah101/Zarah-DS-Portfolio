@@ -28,7 +28,7 @@ Streamlit (interactive dashboards & AI interfaces)
 
 | Project | Description |
 |----------|-------------|
-| [**Agentic RAG Assistant**](projects/agentic_rag_assistant) | Document Q&A agent on the Claude API. Breaks questions into sub-questions, retrieves context for each, and retries when context is thin. Served with FastAPI. |
+| [**Agentic RAG Assistant**](projects/agentic_rag_assistant) | Document Q&A agent on the Claude API with FastAPI. Breaks questions into sub-questions and retries when context is thin. Improved from 11/15 to 14/15 on its eval set, with 6/6 on held-out questions. |
 | **Paris Travel Assistant** | GPT-powered conversational assistant delivering travel insights about Paris landmarks and museums. |
 | **Fraud Detection Model** | Random Forest model for fraud detection in highly imbalanced datasets with precision/recall optimization. |
 | **World Happiness Report EDA** | Exploratory data analysis examining global happiness trends using visualization and correlation analysis. |
